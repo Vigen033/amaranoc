@@ -1,0 +1,60 @@
+// search.ts
+export const itemsw = [
+
+    {
+        id: 14,
+        image: "https://amaranoc.am/_next/image?url=https%3A%2F%2Fapi.amaranoc.am%2Fcompressed_images%2Fcompressed_1751016616494--0.6916111956605249image.webp&w=1920&q=75",
+        location: "Arzakan",
+        people: 10,
+        hasGazar: false,
+        price: "70,000 Դ",
+        className: "relative top-[75px] left-[5px]",
+        class: "relative top-[50px] left-[40px] text-[20px] leading-[28px] font-normal tracking-normal text-[#585e6d] font-impact ",
+
+    },
+    {
+        id: 15,
+        image: "https://amaranoc.am/_next/image?url=https%3A%2F%2Fapi.amaranoc.am%2F1745841646587--0.11524670507536361image_optimized.webp&w=1920&q=75",
+        location: "Dilijan",
+        people: 50,
+        hasGazar: false,
+        price: "50,000 Դ",
+        className: "relative top-[75px] left-[5px]",
+        class: "relative top-[50px] left-[40px] text-[20px] leading-[28px] font-normal tracking-normal text-[#585e6d] font-impact ",
+
+    },
+    {
+        id: 16,
+        image: "https://amaranoc.am/_next/image?url=https%3A%2F%2Fapi.amaranoc.am%2Fcompressed_images%2Fcompressed_1745829084737--0.12708329351840164image.webp&w=1920&q=75",
+        location: "Mrgashen",
+        people: 25,
+        hasGazar: false,
+        price: "35,000 Դ",
+        className: "relative top-[75px] left-[5px]",
+        class: "relative top-[50px] left-[40px] text-[20px] leading-[28px] font-normal tracking-normal text-[#585e6d] font-impact ",
+
+
+    },
+    {
+        id: 17,
+        image: "https://amaranoc.am/_next/image?url=https%3A%2F%2Fapi.amaranoc.am%2Fcompressed_images%2Fcompressed_1745663138890--0.5443015474707349image.webp&w=1920&q=75",
+        location: "Dilijan",
+        people: 6,
+        hasGazar: false,
+        price: "40,000 Դ",
+        className: "relative top-[75px] left-[5px]",
+        class: "relative top-[50px] left-[40px] text-[20px] leading-[28px] font-normal tracking-normal text-[#585e6d] font-impact ",
+
+    },
+    {
+        id: 18,
+        image: "https://amaranoc.am/_next/image?url=https%3A%2F%2Fapi.amaranoc.am%2Fcompressed_images%2Fcompressed_1745661238958--0.4288049568652368image.webp&w=1920&q=75",
+        location: "Tsaghkadzor",
+        people: 7,
+        hasGazar: false,
+        price: "75,000 Դ",
+        className: "relative top-[75px] left-[5px]",
+        class: "relative top-[50px] left-[40px] text-[20px] leading-[28px] font-normal tracking-normal text-[#585e6d] font-impact ",
+
+    }
+];
