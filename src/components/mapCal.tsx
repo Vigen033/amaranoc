@@ -72,7 +72,6 @@ const MapCal: React.FC = () => {
                   ? `${date[0]?.toDateString()} - ${date[1]?.toDateString()}`
                   : date?.toDateString()}
               </span>
-              
               <button
                 onClick={toggleCalendar}
                 className="bg-orange-500 text-white rounded px-4 py-1 hover:bg-orange-600"

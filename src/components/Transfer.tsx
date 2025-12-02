@@ -19,4 +19,5 @@ const Transfer: React.FC = () => (
         }
     </div >
 );
+
 export default Transfer;

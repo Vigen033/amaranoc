@@ -1,11 +1,3 @@
-//  Կառավարում է user-ի մուտքը Firebase-ի միջոցով,
-//  Պահում է user-ի տվյալները,
-//  Հսկում է՝ որ էջ կարող է user-ը տեսնել՝ login-ի վրա հիմնված,
-//  Եվ սահմանում է ամբողջ կայքի հիմնական երթուղիները (routes)։
-
-
-// Ներմուծում ես React, ռոութերները (Routes/Route/Navigate) և Firebase-ի auth-ը։
-// Բացի այդ, բերում ես բոլոր էջերը (Home, Login, Register, AboutUs...)։
 import React, { useState, useEffect, ReactElement } from "react";
 import { Routes, Route, Navigate, useNavigate } from "react-router-dom";
 import { auth } from "./firebase";
@@ -25,12 +17,11 @@ import AboutUs from "./pages/AboutUs";
 import "./index.css";
 import "./App.css";
 
-//Պահում է՝user-ը մուտք արա՞ծ է (isLoggedIn) նրա email-ը և firebase ID-ն (userEmail, userUid)։
 export default function App(): ReactElement {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [userEmail, setUserEmail] = useState<string | null>(null);
   const [userUid, setUserUid] = useState<string | null>(null);
-  
+
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -50,14 +41,14 @@ export default function App(): ReactElement {
 
     return () => unsubscribe();
   }, []);
-  // Երբ user-ը մուտք է գործում, պահում է email-ը ու uid-ը state-ի մեջ ու localStorage-ում,
-  // և նշում է, որ մուտք է արված (isLoggedIn = true)։
+
   const handleLogin = (email: string, uid?: string): void => {
     localStorage.setItem("userEmail", email);
     setUserEmail(email);
     if (uid) setUserUid(uid);
     setIsLoggedIn(true);
   };
+
   const handleLogout = (): void => {
     auth.signOut();
     localStorage.removeItem("userEmail");

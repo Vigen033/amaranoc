@@ -1,7 +1,4 @@
-// Ստեղծում է նոր user Firebase-ում
-//  Պահում է email-ը localStorage-ում
-//  Տանում է գլխավոր էջ
-//  Ցույց է տալիս սխալներ, եթե մուտքագրումը սխալ է
+// Register.tsx
 import React, { useState } from "react";
 import { createUserWithEmailAndPassword } from "firebase/auth";
 import { auth } from "../firebase";

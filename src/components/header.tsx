@@ -1,9 +1,3 @@
-// Ներմուծում է React, useNavigate, և local store (useFavoriteStore)։
-// Բեռնում է մենյուն Firebase Realtime Database-ից՝ headerMenu.json։
-// Հսկում է scroll-ը՝ վերև շարժվելիս ցույց է տալիս "փակցված" (sticky) header։
-// Ցույց է տալիս header bar, որտեղ կան՝
-// patrastum e menyun
-
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import HeaderMenu from "./HeaderMenu";

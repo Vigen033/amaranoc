@@ -1,4 +1,3 @@
-// Այս ֆայլը կապում է քո React ծրագիրը Firebase-ի հետ և պատրաստ է auth ու database օգտագործելու համար։
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";

@@ -1,9 +1,3 @@
-// Մուտք է գործում Firebase-ի միջոցով,
-// Պահում է user-ի email-ը,
-// Տանում է user-ին գլխավոր էջ,
-// Ցույց է տալիս սխալներ, եթե մուտքը չի հաջողվում։
-
-
 import React, { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import { signInWithEmailAndPassword } from "firebase/auth";
